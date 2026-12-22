@@ -5,7 +5,7 @@ One spoon of peanut butter is the whole restaurant trick.
 
 from pathlib import Path
 
-# Ten seconds, one spoon, a completely different bowl.
+# Ten seconds, one spoon, and a completely different bowl of noodles.
 UPGRADE = (
     "Whisk a spoon of peanut butter into the hot broth: it turns thin and "
     "salty into silky, nutty, restaurant-rich in ten seconds."
